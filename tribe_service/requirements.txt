@@ -1,0 +1,8 @@
+fastapi>=0.111
+uvicorn[standard]>=0.29
+numpy>=1.26
+moviepy>=1.0.3
+nilearn>=0.10
+nibabel>=5.2
+# tribev2: pip install -e git+https://github.com/facebookresearch/tribev2
+# (or clone locally and: pip install -e /path/to/tribev2)
